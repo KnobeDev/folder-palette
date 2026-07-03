@@ -22,7 +22,10 @@
   padding: 0;
   border: 1px solid var(--background-modifier-border);
   border-radius: 6px;
-  background: var(--swatch);
+  /* !important: Obsidian's own button:not(.clickable-icon) rule out-specifies
+     this class and paints every swatch --interactive-normal gray without it. */
+  background: var(--swatch) !important;
+  box-shadow: none !important;
   cursor: pointer;
 }
 .folder-palette-swatch:hover {

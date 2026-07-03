@@ -32,11 +32,15 @@ const FALLBACK_SWATCHES = [
 const EMOJI_PRESETS = ["😂", "🔥", "💀", "🚀", "📚", "🎸", "🧪", "🎨", "🏴‍☠️", "✨", "🧠", "📌"];
 
 const PATTERNS = {
-  none:    { label: "None" },
-  stripes: { label: "Stripes" },
-  dots:    { label: "Dots" },
-  grid:    { label: "Grid" },
-  checker: { label: "Checker" },
+  none:      { label: "None" },
+  stripes:   { label: "Stripes" },
+  dots:      { label: "Dots" },
+  grid:      { label: "Grid" },
+  checker:   { label: "Checker" },
+  zigzag:    { label: "Zigzag" },
+  waves:     { label: "Waves" },
+  lines:     { label: "Lines" },
+  crosshatch:{ label: "Crosshatch" },
 };
 
 const COLORED_TAGS_DATA = ".obsidian/plugins/colored-tags/data.json";
@@ -107,6 +111,14 @@ function patternCss(kind) {
       return `background-image: linear-gradient(${C} 1px, transparent 1px), linear-gradient(90deg, ${C} 1px, transparent 1px); background-size: 13px 13px;`;
     case "checker":
       return `background-image: repeating-conic-gradient(${C} 0% 25%, transparent 0% 50%); background-size: 16px 16px;`;
+    case "zigzag":
+      return `background-image: linear-gradient(135deg, ${C} 25%, transparent 25%), linear-gradient(225deg, ${C} 25%, transparent 25%), linear-gradient(45deg, ${C} 25%, transparent 25%), linear-gradient(315deg, ${C} 25%, transparent 25%); background-position: 7px 0, 7px 0, 0 0, 0 0; background-size: 14px 14px;`;
+    case "waves":
+      return `background-image: radial-gradient(circle at 100% 50%, transparent 20%, ${C} 21%, ${C} 30%, transparent 31%), radial-gradient(circle at 0% 50%, transparent 20%, ${C} 21%, ${C} 30%, transparent 31%); background-size: 22px 32px; background-position: 0 0, 0 16px;`;
+    case "lines":
+      return `background-image: repeating-linear-gradient(0deg, ${C} 0 1px, transparent 1px 7px);`;
+    case "crosshatch":
+      return `background-image: repeating-linear-gradient(45deg, ${C} 0 1px, transparent 1px 8px), repeating-linear-gradient(-45deg, ${C} 0 1px, transparent 1px 8px);`;
     default:
       return "";
   }
