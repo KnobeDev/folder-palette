@@ -1,9 +1,9 @@
 {
   "id": "folder-palette",
   "name": "Folder Palette",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "minAppVersion": "1.4.0",
-  "description": "Right-click any folder to set its highlight color. Companion to the Colorful Focus theme's folder color cycle; picks up the Colored Tags palette when available.",
+  "description": "Right-click any folder to style it: day/night-safe colors (auto-contrast per mode), custom font color, background patterns, emoji, and Discord/Slack-style custom image icons from your vault.",
   "author": "Joshua Hori",
   "authorUrl": "https://github.com/jdhori",
   "isDesktopOnly": false
