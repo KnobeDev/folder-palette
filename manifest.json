@@ -1,0 +1,10 @@
+{
+  "id": "folder-palette",
+  "name": "Folder Palette",
+  "version": "0.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "Right-click any folder to set its highlight color. Companion to the Colorful Focus theme's folder color cycle; picks up the Colored Tags palette when available.",
+  "author": "Joshua Hori",
+  "authorUrl": "https://github.com/jdhori",
+  "isDesktopOnly": false
+}

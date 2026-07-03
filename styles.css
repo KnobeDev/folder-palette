@@ -1,0 +1,53 @@
+/* Folder Palette — color picker modal */
+.folder-palette-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 6px 2px;
+}
+.folder-palette-swatch {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  padding: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--swatch);
+  cursor: pointer;
+}
+.folder-palette-swatch:hover {
+  transform: scale(1.12);
+}
+.folder-palette-swatch:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+.folder-palette-swatch.is-current {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+.folder-palette-custom {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+.folder-palette-custom input[type="color"] {
+  width: 44px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: none;
+  cursor: pointer;
+}
+.folder-palette-actions {
+  margin-top: 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .folder-palette-swatch:hover {
+    transform: none;
+  }
+}
